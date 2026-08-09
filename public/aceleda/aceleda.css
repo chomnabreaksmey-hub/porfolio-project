@@ -1,0 +1,306 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --header-bg: #1b3351;
+    --main-bg : #122133;
+    --txt-yellow :#b29741;
+    --pd-inline : 180px;
+    --main-font: "Montserrat", san-serif;
+}
+header{
+    height: 130px;
+    background-color: var(--header-bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: var(--pd-inline);
+    box-shadow: 0 3px 18px 3px rgba(0, 0, 0, 0, 831);
+    position: relative;
+
+    
+    
+}
+header .logo{
+    width: 245px;
+    height: 65px;
+}
+header .logo img{
+    width: 100%;
+    height: 100%;
+}
+header .ul{
+    display: flex;
+    list-style: none;
+
+    
+}
+header .ul .li .a{
+  
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 12px;
+    padding: 13px 15px;
+    display: block;
+    border-radius: 10px;
+    transition: 200ms all ease-in-out;
+    font-family: var(--main-font);
+    
+
+   
+
+
+    
+
+}
+header .ul .li:nth-child(4) .a{
+    color: var(--txt-yellow);
+}
+header .ul .li #a{
+    padding: 9.5px 15px;
+}
+header .ul .li .a img{
+    width: 30px;
+    border: 1px solid white;
+    border-radius: 3px;   
+}
+header .ul .li .a:hover{
+    background-color: var(--main-bg);
+}
+header .ul .li:nth-child(2) .a i, .li:nth-child(4) .a i{
+    transform: rotate(180deg);
+    transition: 100ms all ease-in-out;
+ 
+ 
+}
+header .ul .li:nth-child(2) .a:hover i, .li:nth-child(4) .a:hover i{
+    transform: rotate(0deg);
+}
+header .ul .li{
+    position: relative;
+}
+header .ul .li .drop1{
+    width: 220px;
+    height: 0;
+    background-color: var(--main-bg);
+    position: absolute;
+    top: 100%;
+    right: 0;
+    border-radius: 7px;
+    border: 1px solid gray;
+    overflow: hidden;
+    visibility: hidden;
+    transition: 100ms all ease-in-out;
+    z-index: 60;
+}
+header .ul .li .drop1 ul, .drop2 ul{
+
+    list-style: none;
+    padding-block: 10px;
+    padding-inline: 10px;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+}
+   
+            
+
+
+header .ul .li .drop1 ul li a, .drop2 ul li a{
+    color: white;
+    text-decoration: none;
+    padding-block: 8px;
+    display: block;
+    font-family: var(--main-font);
+    text-transform: capitalize;
+    font-size: 13px;
+    transition: 150ms all ease-in-out;
+
+}
+header .ul .li .drop1 ul li a:hover, .drop2 ul li .a:hover{
+    color: var(--txt-yellow);
+    text-decoration: underline;
+    
+}
+header .ul .li .drop1 .hr{
+    width: 100%;
+    height: 0.5px;
+    background-color: gray;
+}
+header .ul .li:hover .drop1{
+    height: 260px;
+    visibility: visible;
+} 
+header .ul .li .drop2{
+    width: 220px;
+    height: 0;
+    background-color: var(--main-bg);
+    position: absolute;
+    top: 100%;
+    right: 0;
+    border-radius: 7px;
+    border: 1px solid gray;
+    overflow: hidden;
+    visibility: hidden;
+    transition: 100ms all ease-in-out;
+}
+header .ul .li:hover .drop2{
+    height: 90px;
+    visibility: visible;
+}
+
+
+
+
+.navigation{
+    background-color: var(--main-bg);
+    display: flex;
+    justify-content: space-between;
+    padding-inline: var(--pd-inline);
+    align-items: center;
+   
+
+
+}
+.navigation .menu .ul{
+    display: flex;
+    list-style: none;
+}
+.navigation .menu .ul .li a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 550;
+    font-size: 13.5px;
+    padding: 28px 18px;
+    display: block;
+    font-family: var(--main-font);
+    border-radius: 10px;
+    transition: 100ms all ease-in-out;
+
+  
+   
+
+
+}
+.navigation .menu .ul .li:first-child .a{
+    padding-left: 0;
+}
+.navigation .menu .ul .li .a i{
+    transform: rotate(180deg);
+    transition: 100ms all ease-in-out;
+    
+}
+.navigation .menu .ul .li .a:hover i{
+    transform: rotate(0);
+}
+.navigation .exchange ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navigation .exchange ul li a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-family: var(--main-font);
+
+}
+.navigation .exchange ul li a img{
+    width: 30px;
+}
+.section-hero{
+    background-color:var(--main-bg);
+    height: 410px;
+    padding-inline:var(--pd-inline);
+    box-shadow: 0 3px 18px 3px rgba(0, 0, 0, 0, 831);
+    position: relative;
+
+
+}
+.swiper {
+      width: 100%;
+      height: 100%;
+    
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+       
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .swiper {
+      margin-left: auto;
+      margin-right: auto;
+     
+    }
+    .section1{
+        display: flex;
+        background-color: var(--main-bg);
+        padding-inline: 230px;
+        padding-block: 50px; 
+       
+       
+
+    }
+    .section1 .block{
+        width: calc(100%/8);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: white;
+        gap: 20px;
+        font-family: var(--main-font);
+        font-weight: 550;
+   
+    }
+    .section1 .block .img{
+        border: 1px solid gray;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 100ms all ease-in-out;
+    }
+    .section1 .block img{
+        width: 40px;
+    }
+    .section1 .block .img:hover{
+        border-color: white;
+    }
+    .section1 .block a{
+        text-decoration: none;
+        font-family: var(--main-font);
+        font-weight: 50;
+        font-size: 10px;
+        color:white;
+        border-radius: 2px solid transparent;
+        transition: 250ms all ease-in-out;
+        text-transform: uppercase;
+       
+    }
+    .section1 .block:hover a{
+        border-bottom: 2px solid white;
+    }
+    
